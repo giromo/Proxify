@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 1 | hysteria2 | Aza-13 | 10:34 | Ping: 109.19ms
-hysteria2://Telegram@179.61.138.145:443?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 2 | hysteria2 | Aza-13 | 10:34 | Ping: 122.21ms
-hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 3 | hysteria2 | Aza-13 | 10:34 | Ping: 130.16ms
+hysteria2://8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6@23.94.78.254:443/?insecure=1&sni=dl2.yuanshicheng.com#🌐سرور 1 | hysteria2 | Aza-13 | 19:31 | Ping: 41.37ms
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 4 | hysteria2 | Aza-13 | 19:31 | Ping: 187.39ms
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?sni=sni-here.com#🌐سرور 2 | hysteria2 | Aza-13 | 19:31 | Ping: 128.98ms
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 3 | hysteria2 | Aza-13 | 19:31 | Ping: 167.03ms
