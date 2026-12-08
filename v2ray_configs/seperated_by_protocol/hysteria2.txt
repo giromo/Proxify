@@ -3,23 +3,23 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?insecure=0&sni=pl.alderfield.apruxdomain.xyz#🌐سرور 15 | hysteria2 | Aza-16 | 16:21 | Ping: 180.40ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#🌐سرور 17 | hysteria2 | Aza-16 | 16:21 | Ping: 196.35ms
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=0&sni=dc1.evilnet.lat#🌐سرور 2 | hysteria2 | Aza-16 | 16:21 | Ping: 141.11ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?sni=fi.alderfield.apruxdomain.xyz#🌐سرور 20 | hysteria2 | Aza-16 | 16:21 | Ping: 210.23ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443/?insecure=1&sni=fi.alderfield.apruxdomain.xyz#🌐سرور 9 | hysteria2 | Aza-16 | 16:21 | Ping: 164.43ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?insecure=1&sni=fi.alderfield.apruxdomain.xyz#🌐سرور 7 | hysteria2 | Aza-16 | 16:21 | Ping: 162.17ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?insecure=0&sni=fi.alderfield.apruxdomain.xyz#🌐سرور 13 | hysteria2 | Aza-16 | 16:21 | Ping: 172.86ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443/?sni=nl.alderfield.apruxdomain.xyz#🌐سرور 3 | hysteria2 | Aza-16 | 16:21 | Ping: 141.37ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?insecure=1&sni=fi.alderfield.apruxdomain.xyz#🌐سرور 11 | hysteria2 | Aza-16 | 16:21 | Ping: 166.85ms
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443?insecure=1&sni=pl-reserv.alderfield.apruxdomain.xyz#🌐سرور 10 | hysteria2 | Aza-16 | 16:21 | Ping: 166.05ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443/?insecure=1&sni=se.alderfield.apruxdomain.xyz#🌐سرور 19 | hysteria2 | Aza-16 | 16:21 | Ping: 206.51ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#🌐سرور 14 | hysteria2 | Aza-16 | 16:21 | Ping: 176.72ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?insecure=1&sni=se-reserv.alderfield.apruxdomain.xyz#🌐سرور 8 | hysteria2 | Aza-16 | 16:21 | Ping: 163.56ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443?insecure=0&sni=nl.alderfield.apruxdomain.xyz#🌐سرور 4 | hysteria2 | Aza-16 | 16:21 | Ping: 141.37ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?insecure=0&sni=pl.alderfield.apruxdomain.xyz#🌐سرور 12 | hysteria2 | Aza-16 | 16:21 | Ping: 171.40ms
-hysteria2://self@vps.wannian.fun:443?sni=vps.wannian.fun#🌐سرور 18 | hysteria2 | Aza-16 | 16:21 | Ping: 198.29ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.3.221.167:443/?sni=de-reserv.alderfield.apruxdomain.xyz#🌐سرور 6 | hysteria2 | Aza-16 | 16:21 | Ping: 145.36ms
-hysteria2://aeMYG6D9j9a9WwKELztMbmoo@107.174.40.74:443?insecure=1&sni=www.microsoft.com#🌐سرور 1 | hysteria2 | Aza-16 | 16:21 | Ping: 18.62ms
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443?insecure=0&sni=pl-reserv.alderfield.apruxdomain.xyz#🌐سرور 16 | hysteria2 | Aza-16 | 16:21 | Ping: 192.80ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443?sni=nl.alderfield.apruxdomain.xyz#🌐سرور 5 | hysteria2 | Aza-16 | 16:21 | Ping: 143.23ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.3.221.167:443?sni=de-reserv.alderfield.apruxdomain.xyz#🌐سرور 8 | hysteria2 | Aza-17 | 06:19 | Ping: 112.55ms
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#🌐سرور 11 | hysteria2 | Aza-17 | 06:19 | Ping: 119.10ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443/?insecure=1&sni=se.alderfield.apruxdomain.xyz#🌐سرور 20 | hysteria2 | Aza-17 | 06:19 | Ping: 144.84ms
+hysteria2://Telegram@179.61.138.145:443?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 7 | hysteria2 | Aza-17 | 06:19 | Ping: 112.36ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.3.221.167:443?sni=de-reserv.alderfield.apruxdomain.xyz#🌐سرور 3 | hysteria2 | Aza-17 | 06:19 | Ping: 106.00ms
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 12 | hysteria2 | Aza-17 | 06:19 | Ping: 119.83ms
+hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@31.59.157.71:443/?sni=backup.medic-ml.ru#🌐سرور 4 | hysteria2 | Aza-17 | 06:19 | Ping: 106.50ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#🌐سرور 13 | hysteria2 | Aza-17 | 06:19 | Ping: 122.86ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443/?sni=dc1.evilnet.lat#🌐سرور 2 | hysteria2 | Aza-17 | 06:19 | Ping: 101.84ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443/?insecure=1&sni=fi.alderfield.apruxdomain.xyz#🌐سرور 9 | hysteria2 | Aza-17 | 06:19 | Ping: 116.63ms
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443?insecure=1&sni=pl-reserv.alderfield.apruxdomain.xyz#🌐سرور 17 | hysteria2 | Aza-17 | 06:19 | Ping: 135.89ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#🌐سرور 5 | hysteria2 | Aza-17 | 06:19 | Ping: 106.57ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#🌐سرور 16 | hysteria2 | Aza-17 | 06:19 | Ping: 134.97ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443?sni=nl.alderfield.apruxdomain.xyz#🌐سرور 6 | hysteria2 | Aza-17 | 06:19 | Ping: 106.79ms
+hysteria2://capadm402393c2@51.89.194.151:443?insecure=1&sni=vpn.local&obfs=salamander&obfs-password=rmPifBmgj3g17UcS#🌐سرور 1 | hysteria2 | Aza-17 | 06:19 | Ping: 90.50ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#🌐سرور 15 | hysteria2 | Aza-17 | 06:19 | Ping: 124.77ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?insecure=0&alpn=h3&sni=se-reserv.alderfield.apruxdomain.xyz#🌐سرور 10 | hysteria2 | Aza-17 | 06:19 | Ping: 117.17ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443?insecure=1&sni=se.alderfield.apruxdomain.xyz#🌐سرور 14 | hysteria2 | Aza-17 | 06:19 | Ping: 124.35ms
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 18 | hysteria2 | Aza-17 | 06:19 | Ping: 138.93ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443/?insecure=1&sni=se-reserv.alderfield.apruxdomain.xyz#🌐سرور 19 | hysteria2 | Aza-17 | 06:19 | Ping: 143.66ms
