@@ -3,23 +3,23 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 15 | hysteria2 | Aza-21 | 06:42 | Ping: 173.93ms
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?sni=us.oneokser.com#🌐سرور 7 | hysteria2 | Aza-21 | 06:42 | Ping: 145.25ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 10 | hysteria2 | Aza-21 | 06:42 | Ping: 151.11ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?insecure=0&alpn=h3&sni=se-reserv.alderfield.apruxdomain.xyz#🌐سرور 19 | hysteria2 | Aza-21 | 06:42 | Ping: 193.49ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#🌐سرور 18 | hysteria2 | Aza-21 | 06:42 | Ping: 193.01ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 8 | hysteria2 | Aza-21 | 06:42 | Ping: 146.76ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#🌐سرور 13 | hysteria2 | Aza-21 | 06:42 | Ping: 172.76ms
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz#🌐سرور 12 | hysteria2 | Aza-21 | 06:42 | Ping: 166.29ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 14 | hysteria2 | Aza-21 | 06:42 | Ping: 173.29ms
-hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 9 | hysteria2 | Aza-21 | 06:42 | Ping: 148.10ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 16 | hysteria2 | Aza-21 | 06:42 | Ping: 175.21ms
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?#🌐سرور 1 | hysteria2 | Aza-21 | 06:42 | Ping: 39.35ms
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443/?sni=proxy.oneokser.com#🌐سرور 6 | hysteria2 | Aza-21 | 06:42 | Ping: 145.23ms
-hy2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443/#🇺🇸9@exclavevpn#🌐سرور 2 | unknown | Aza-21 | 06:42 | Ping: 68.66ms
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443/?sni=edge1.oneokser.com#🌐سرور 4 | hysteria2 | Aza-21 | 06:42 | Ping: 139.19ms
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443?sni=proxy.oneokser.com#🌐سرور 3 | hysteria2 | Aza-21 | 06:42 | Ping: 139.02ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 11 | hysteria2 | Aza-21 | 06:42 | Ping: 152.11ms
-hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@buch-3.turbo-tunnel.com:443/#🌐سرور 20 | hysteria2 | Aza-21 | 06:42 | Ping: 390.98ms
-hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?insecure=1&sni=buch-3.turbo-tunnel.com#🌐سرور 17 | hysteria2 | Aza-21 | 06:42 | Ping: 187.07ms
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#🌐سرور 5 | hysteria2 | Aza-21 | 06:42 | Ping: 140.08ms
+hy2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443/#🇺🇸9@exclavevpn#🌐سرور 3 | unknown | Aza-21 | 21:57 | Ping: 72.69ms
+hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?#🌐سرور 1 | hysteria2 | Aza-21 | 21:57 | Ping: 32.96ms
+hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 10 | hysteria2 | Aza-21 | 21:57 | Ping: 149.33ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443/?sni=dc1.evilnet.lat#🌐سرور 8 | hysteria2 | Aza-21 | 21:57 | Ping: 144.79ms
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz#🌐سرور 19 | hysteria2 | Aza-21 | 21:57 | Ping: 199.38ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 9 | hysteria2 | Aza-21 | 21:57 | Ping: 146.16ms
+hysteria2://KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@31.76.21.209:443?sni=pine60.gazette.help#🌐سرور 13 | hysteria2 | Aza-21 | 21:57 | Ping: 167.58ms
+hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@buch-3.turbo-tunnel.com:443?#🌐سرور 20 | hysteria2 | Aza-21 | 21:57 | Ping: 405.77ms
+hy2://FuxeHy2_2026Pass@38.207.136.9:443/?insecure=1&sni=jp.fuxe-source.top#🇯🇵 11@exclavevpn#🌐سرور 4 | unknown | Aza-21 | 21:57 | Ping: 98.35ms
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#🌐سرور 5 | hysteria2 | Aza-21 | 21:57 | Ping: 134.24ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#🌐سرور 15 | hysteria2 | Aza-21 | 21:57 | Ping: 172.84ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443/?sni=dc1.evilnet.lat#🌐سرور 7 | hysteria2 | Aza-21 | 21:57 | Ping: 141.00ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 17 | hysteria2 | Aza-21 | 21:57 | Ping: 174.10ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 11 | hysteria2 | Aza-21 | 21:57 | Ping: 149.50ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 12 | hysteria2 | Aza-21 | 21:57 | Ping: 150.64ms
+hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?sni=img.chesslore.wiki&fp=chrome#🌐سرور 2 | hysteria2 | Aza-21 | 21:57 | Ping: 36.65ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 16 | hysteria2 | Aza-21 | 21:57 | Ping: 173.67ms
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443/?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#🌐سرور 18 | hysteria2 | Aza-21 | 21:57 | Ping: 180.88ms
+hysteria2://capadm258b1ab7@95.216.27.15:443?insecure=1&sni=vpn.local&obfs=salamander&obfs-password=RdUhzis2KPCYxV3y#🌐سرور 14 | hysteria2 | Aza-21 | 21:57 | Ping: 168.48ms
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443?insecure=0&sni=cache.oneokser.com#🌐سرور 6 | hysteria2 | Aza-21 | 21:57 | Ping: 138.10ms
