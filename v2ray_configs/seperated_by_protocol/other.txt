@@ -3,13 +3,13 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-# 👑 Maintained by: ALIILAPRO
-# 📊 Total Configs: 6314
-# 📅 Last Update: 2026-12-17 - 18:34 (IR-🇮🇷)
-==================================================
-#🌐 به روزرسانی شده در Aza-26 | 13:30 | MTSRVRS
-# ========================================
-# 📥 Subscription Link: https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt
-# ============ OTHER CONFIGS ============
-# 🤖 Auto-Updated VPN Configs
+# 📊 Total Configs: 6357
 # 📢 Channel: @dailyv2rayCF
+# 👑 Maintained by: ALIILAPRO
+# 📥 Subscription Link: https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt
+# 🤖 Auto-Updated VPN Configs
+#🌐 به روزرسانی شده در Aza-27 | 00:28 | MTSRVRS
+# ============ OTHER CONFIGS ============
+==================================================
+# ========================================
+# 📅 Last Update: 2026-12-17 - 23:10 (IR-🇮🇷)
