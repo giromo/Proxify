@@ -3,17 +3,22 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#🌐سرور 1 | hysteria2 | Aza-29 | 09:27 | Ping: 102.36ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 7 | hysteria2 | Aza-29 | 09:27 | Ping: 224.52ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 9 | hysteria2 | Aza-29 | 09:27 | Ping: 225.76ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#🌐سرور 12 | hysteria2 | Aza-29 | 09:27 | Ping: 227.95ms
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=0#🌐سرور 14 | hysteria2 | Aza-29 | 09:27 | Ping: 547.98ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#🌐سرور 11 | hysteria2 | Aza-29 | 09:27 | Ping: 227.08ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#🌐سرور 8 | hysteria2 | Aza-29 | 09:27 | Ping: 225.41ms
-hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 3 | hysteria2 | Aza-29 | 09:27 | Ping: 113.05ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 6 | hysteria2 | Aza-29 | 09:27 | Ping: 224.16ms
-hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#🌐سرور 4 | hysteria2 | Aza-29 | 09:27 | Ping: 204.10ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 10 | hysteria2 | Aza-29 | 09:27 | Ping: 226.41ms
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#🌐سرور 2 | hysteria2 | Aza-29 | 09:27 | Ping: 104.37ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 13 | hysteria2 | Aza-29 | 09:27 | Ping: 229.39ms
-hy2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443/?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#🇸🇬 16@exclavevpn#🌐سرور 5 | unknown | Aza-29 | 09:27 | Ping: 204.55ms
+hy2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443/?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#🇸🇬 16@exclavevpn#🌐سرور 10 | unknown | Aza-29 | 15:25 | Ping: 181.63ms
+hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 7 | hysteria2 | Aza-29 | 15:25 | Ping: 135.81ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad#🌐سرور 3 | hysteria2 | Aza-29 | 15:25 | Ping: 127.73ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 18 | hysteria2 | Aza-29 | 15:25 | Ping: 213.71ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#🌐سرور 12 | hysteria2 | Aza-29 | 15:25 | Ping: 200.25ms
+hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@de.1.22.washing.help:443?insecure=1&sni=germany1.h2corp.local#🌐سرور 1 | hysteria2 | Aza-29 | 15:25 | Ping: 45.24ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#🌐سرور 5 | hysteria2 | Aza-29 | 15:25 | Ping: 130.87ms
+hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@de.1.22.washing.help:443/?insecure=1&sni=germany1.h2corp.local#🌐سرور 2 | hysteria2 | Aza-29 | 15:25 | Ping: 47.11ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 17 | hysteria2 | Aza-29 | 15:25 | Ping: 201.98ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 15 | hysteria2 | Aza-29 | 15:25 | Ping: 201.20ms
+hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#🌐سرور 11 | hysteria2 | Aza-29 | 15:25 | Ping: 186.74ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#🌐سرور 9 | hysteria2 | Aza-29 | 15:25 | Ping: 168.86ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 16 | hysteria2 | Aza-29 | 15:25 | Ping: 201.44ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#🌐سرور 14 | hysteria2 | Aza-29 | 15:25 | Ping: 200.59ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#🌐سرور 4 | hysteria2 | Aza-29 | 15:25 | Ping: 128.43ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#🌐سرور 8 | hysteria2 | Aza-29 | 15:25 | Ping: 139.52ms
+hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@de.1.22.washing.help:443?insecure=1&sni=germany1.h2corp.local#🌐سرور 19 | hysteria2 | Aza-29 | 15:25 | Ping: 239.23ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#🌐سرور 13 | hysteria2 | Aza-29 | 15:25 | Ping: 200.51ms
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#🌐سرور 6 | hysteria2 | Aza-29 | 15:25 | Ping: 132.31ms
