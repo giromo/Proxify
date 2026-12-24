@@ -3,9 +3,8 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 5 | hysteria2 | Dey-03 | 06:32 | Ping: 175.21ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#🌐سرور 4 | hysteria2 | Dey-03 | 06:32 | Ping: 174.08ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#🌐سرور 3 | hysteria2 | Dey-03 | 06:32 | Ping: 173.62ms
-hysteria2://1798449136@84.38.185.57:443?insecure=1&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#🌐سرور 6 | hysteria2 | Dey-03 | 06:32 | Ping: 225.44ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 2 | hysteria2 | Dey-03 | 06:32 | Ping: 173.42ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 1 | hysteria2 | Dey-03 | 06:32 | Ping: 173.08ms
+hysteria2://1798449136@84.38.185.57:443?insecure=1&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#🌐سرور 1 | hysteria2 | Dey-03 | 14:05 | Ping: 142.11ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#🌐سرور 5 | hysteria2 | Dey-03 | 14:05 | Ping: 214.77ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 2 | hysteria2 | Dey-03 | 14:05 | Ping: 205.77ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 4 | hysteria2 | Dey-03 | 14:05 | Ping: 214.11ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#🌐سرور 3 | hysteria2 | Dey-03 | 14:05 | Ping: 206.23ms
