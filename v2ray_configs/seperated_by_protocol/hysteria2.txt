@@ -3,10 +3,10 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#🌐سرور 5 | hysteria2 | Dey-04 | 02:05 | Ping: 207.57ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 6 | hysteria2 | Dey-04 | 02:05 | Ping: 212.27ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 4 | hysteria2 | Dey-04 | 02:05 | Ping: 203.09ms
-hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 1 | hysteria2 | Dey-04 | 02:05 | Ping: 123.25ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#🌐سرور 3 | hysteria2 | Dey-04 | 02:05 | Ping: 202.85ms
-hysteria2://1798449136@84.38.185.57:443?insecure=1&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#🌐سرور 2 | hysteria2 | Dey-04 | 02:05 | Ping: 142.82ms
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 7 | hysteria2 | Dey-04 | 02:05 | Ping: 221.92ms
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور 1 | hysteria2 | Dey-04 | 06:25 | Ping: 137.26ms
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@52.79.200.27:443?insecure=1&sni=www.bing.com#🌐سرور 2 | hysteria2 | Dey-04 | 06:25 | Ping: 148.84ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#🌐سرور 4 | hysteria2 | Dey-04 | 06:25 | Ping: 200.66ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 5 | hysteria2 | Dey-04 | 06:25 | Ping: 201.23ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 7 | hysteria2 | Dey-04 | 06:25 | Ping: 213.65ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#🌐سرور 6 | hysteria2 | Dey-04 | 06:25 | Ping: 202.42ms
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#🌐سرور 3 | hysteria2 | Dey-04 | 06:25 | Ping: 200.25ms
