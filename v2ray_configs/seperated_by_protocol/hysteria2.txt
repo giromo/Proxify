@@ -3,9 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/giromo/Proxify
-hysteria2://1798670539@84.38.185.57:443?insecure=0&sni=kz2.lumacache.com&obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b#🌐سرور 5 | hysteria2 | Dey-10 | 02:17 | Ping: 192.18ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#🌐سرور 1 | hysteria2 | Dey-10 | 02:17 | Ping: 147.28ms
-hysteria2://1798449136@84.38.185.57:443?insecure=0&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#🌐سرور 6 | hysteria2 | Dey-10 | 02:17 | Ping: 195.38ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 3 | hysteria2 | Dey-10 | 02:17 | Ping: 147.77ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 2 | hysteria2 | Dey-10 | 02:17 | Ping: 147.38ms
-hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 4 | hysteria2 | Dey-10 | 02:17 | Ping: 186.47ms
+hysteria2://1798670539@84.38.185.57:443?insecure=0&sni=kz2.lumacache.com&obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b#🌐سرور 4 | hysteria2 | Dey-10 | 06:58 | Ping: 143.33ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 2 | hysteria2 | Dey-10 | 06:58 | Ping: 107.30ms
+hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#🌐سرور 3 | hysteria2 | Dey-10 | 06:58 | Ping: 111.57ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🌐سرور 1 | hysteria2 | Dey-10 | 06:58 | Ping: 103.41ms
